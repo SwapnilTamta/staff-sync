@@ -1,0 +1,32 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Rahul Sharma",
+      "role": "Frontend Dev",
+      "department": "IT",
+      "salary": 45000
+    },
+    {
+      "id": "2",
+      "name": "Priya Singh",
+      "role": "HR Manager",
+      "department": "HR",
+      "salary": 60000
+    },
+    {
+      "id": "3",
+      "name": "Amit Verma",
+      "role": "Backend Dev",
+      "department": "IT",
+      "salary": 55000
+    },
+    {
+      "name": "GUN PAD ",
+      "role": "Table Cleaner",
+      "department": "IT",
+      "salary": 500,
+      "id": "3cec"
+    }
+  ]
+}
