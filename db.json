@@ -22,10 +22,10 @@
       "salary": 55000
     },
     {
-      "name": "GUN PAD ",
-      "role": "Table Cleaner",
+      "name": "Gunther",
+      "role": "Frontend Dev",
       "department": "IT",
-      "salary": 500,
+      "salary": 50000,
       "id": "3cec"
     }
   ]
